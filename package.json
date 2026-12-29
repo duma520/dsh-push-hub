@@ -1,6 +1,6 @@
 {
   "name": "@duma520/dsh-push-hub",
-  "version": "0.40.2",
+  "version": "0.42.1",
   "description": "推送中枢：把消息推到 微信 / 飞书 / 钉钉 / 企业微信 / QQ / Telegram / Slack / Discord / Matrix / 群晖 Chat / 邮件 十二个通道，凭据只存本机、不入库；带自有设置界面",
   "private": true,
   "type": "module",
@@ -11,7 +11,7 @@
     "README.md",
     "docs"
   ],
-  "license": "AGPL-3.0",
+  "license": "BSD-3-Clause",
   "engines": {
     "node": "^22.19.0 || >=24.0.0"
   },
